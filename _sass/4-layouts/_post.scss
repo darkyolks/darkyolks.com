@@ -6,6 +6,26 @@
   margin: 0 auto;
 }
 
+/* Full-width pages that show post cards (Write Ups, Tags) */
+.page--wide {
+  max-width: none;
+
+  .article {
+    flex-grow: 0;
+  }
+
+  .page__content a:not(.article__tag) {
+    border-bottom: 0;
+  }
+
+  .page__content .article__tag {
+    border-bottom: 2px solid rgba($white, 0.4);
+    &:hover {
+      border-color: $brand-color;
+    }
+  }
+}
+
 .post-head {
   margin-bottom: 64px;
 

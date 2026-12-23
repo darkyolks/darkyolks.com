@@ -4,7 +4,7 @@ title: "Exploring Living Off The Land Binaries and Techniques"
 date: 2024-03-26
 description: "A blog post digging into and exploring living off the land (LOTL) binaries and exploitation techniques."
 category: write-ups
-image: '/assets/images/10btGIciM2lFvwZTYlH5t6w.png'
+image: '/assets/images/10btGIciM2lFvwZTYlH5t6w.jpg'
 tags: [educational, red-team]
 ---
 
@@ -12,7 +12,7 @@ tags: [educational, red-team]
 
 ## Living off the Land (LOTL) Binaries - Windows
 
-![Courtesy of DALL-E, prompt provided by Grant Wilsey (darkyolks)](/assets/images/10btGIciM2lFvwZTYlH5t6w.png)
+![Courtesy of DALL-E, prompt provided by Grant Wilsey (darkyolks)](/assets/images/10btGIciM2lFvwZTYlH5t6w.jpg)
 
 When it comes to avoiding detection and maintaining access to a newly hacked system, attackers can become very resourceful. They will often employ techniques that leverage existing system tools on the system to remain hidden, maintain persistence, escalation privileges and exfiltrate data from the target. One such strategy is known as “Living off the Land” (LOTL), where attackers utilize legitimate binaries already present on the target system to execute malicious activities, making it harder for traditional security solutions to detect their actions. I’m interested in learning more about Living-off-the-land techniques, so in this blog post we’ll explore the concept of LOTL binaries and showcase a few simple examples that exploit native Windows capabilities.
 

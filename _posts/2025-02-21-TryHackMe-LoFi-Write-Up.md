@@ -4,7 +4,7 @@ title: "TryHackMe 'LoFi' Walkthrough - Easy"
 date: 2025-02-21
 description: "A walkthrough of the TryHackMe lab 'LoFi'. This lab is a penetration test that includes Local File Inclusion and Path Traversal."
 category: write-ups
-image: '/assets/images/Labs/lofi-girl-cyber.png'
+image: '/assets/images/Labs/lofi-girl-cyber.jpg'
 tags: [labs, educational, penetration-testing]
 ---
 

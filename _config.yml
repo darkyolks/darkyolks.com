@@ -18,12 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-# title: DARKYOLKS
+title: DARKYOLKS
 logo: '/assets/images/yolkPNG.png'
 email: grant@darkyolks.com
 description: Thoughts, write ups, and weird little oddities.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://darkyolks.com" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.darkyolks.com" # the base hostname & protocol for your site, e.g. http://example.com
 # social:
 #  github: darkyolks
 #  linkedin: grant-wilsey
@@ -32,20 +32,20 @@ url: "https://darkyolks.com" # the base hostname & protocol for your site, e.g. 
 # Theme Settings
 author:
   name: Grant Wilsey
-  avatar: /assets/images/darkyolks-favi.jpg
+  avatar: /assets/images/avatar.jpg
 
 # Hero Settings
 hero:
   title: DARKYOLKS
   description: Thoughts, write ups, and weird little oddities.
   image: '/assets/images/hero3.jpg' # background image for home page (hero)
-  url: "https://darkyolks.com"
+  url: "https://www.darkyolks.com"
 
 
 #-------------------------------
 # Contact Settings
 contact:
-  email: grant@darkyolks.com # Add your email for contact form
+  formspree_id: xeoopedk # Formspree form ID used by the contact form
   description: # Add a description of your form
 
 # NOTE
@@ -86,6 +86,7 @@ permalink: pretty
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-feed
 #  - jekyll/tagging
 
 kramdown:
