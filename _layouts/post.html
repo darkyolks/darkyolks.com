@@ -8,7 +8,7 @@ layout: default
       {% if page.image %}
       <div class="col col-6 col-t-12">
         <div class="image-box">
-          <img class="post-image lazy" data-src="{{site.baseurl}}{{page.image}}" alt="{{page.title}}">
+          <img class="post-image" src="{{site.baseurl}}{{page.image}}" fetchpriority="high" alt="{{page.title}}">
         </div>
       </div>
       {% endif %}
@@ -62,7 +62,7 @@ layout: default
   <article class="post animate">
 
     <div class="post__content">
-      {{ content }}
+      {{ content | replace: '<img src=', '<img loading="lazy" src=' }}
     </div>
 
     <div class="post__share">

@@ -55,14 +55,6 @@ $(document).ready(function() {
   });
 
 
-  /* =======================
-  // Animation Load Page
-  ======================= */
-  setTimeout(function(){
-    $('body').addClass('is-in');
-  },150)
-
-
   // =====================
   // Slugify helper (matches Jekyll's slugify filter)
   function slugify(text) {

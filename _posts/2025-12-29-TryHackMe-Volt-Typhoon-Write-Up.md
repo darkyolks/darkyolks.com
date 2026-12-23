@@ -4,7 +4,7 @@ title: "TryHackMe - 'Volt Typhoon' Walkthrough - Medium"
 date: 2025-12-29
 description: "A guided walkthrough of the TryHackMe lab/room called Volt Typhoon. Investigating Splunk logs to track the APT's tactics, techniques and procedures leveraging the MITRE ATT&CK framework."
 category: write-ups
-image: '/assets/images/Labs/volt-typhoon-lab/VT-cover-image.png'
+image: '/assets/images/Labs/volt-typhoon-lab/VT-cover-image.jpg'
 tags: [labs, educational, blue-team]
 ---
 
